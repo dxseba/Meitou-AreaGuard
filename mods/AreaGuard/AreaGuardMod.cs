@@ -25,6 +25,7 @@ public sealed class AreaGuardMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         s_log = context.Log;
         context.AddSettings(Settings);
         context.AddSystem("area-guard", Build, SystemAnchor.End);
